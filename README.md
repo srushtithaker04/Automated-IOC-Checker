@@ -32,68 +32,17 @@ python ioc_checker.py
 | MD5 Hash | 44d88612fea8a8f36de82e1278abb02f |
 | SHA256 Hash | e3b0c44298fc1c149afbf4c8996fb924... |
 
-## Output
+## 📸 Output Screenshots
 
-==================================================
-     AUTOMATED IOC CHECKER — VirusTotal API
-     Report Generated: 2026-04-19 15:12:44
-==================================================
+### 🔹 Output 1
+![Output1](Output%20Images/ioc%20checker%20terminal%20output1.jpeg)
 
-[*] Total IOCs to check: 6
+### 🔹 Output 2
+![Output2](Output%20Images/ioc%20checker%20terminal%20output2.jpeg)
 
-==================================================
-[IP] Checking: 8.8.8.8
-    Reputation Score : 537
-    Malicious        : 0
-    Suspicious       : 0
-    Harmless         : 58
-    ✅ VERDICT: CLEAN
-
-==================================================
-[IP] Checking: 185.220.101.45
-    Reputation Score : -22
-    Malicious        : 16
-    Suspicious       : 3
-    Harmless         : 46
-    ⚠️  VERDICT: MALICIOUS
-
-==================================================
-[DOMAIN] Checking: google.com
-    Malicious        : 0
-    Suspicious       : 0
-    Harmless         : 67
-    Categories       : personal network storage, personal network storage and backup, File Sharing/Storage (alphaMountain.ai), filesharing
-    ✅ VERDICT: CLEAN
-
-==================================================
-[DOMAIN] Checking: malware-test.com
-    Malicious        : 0
-    Suspicious       : 0
-    Harmless         : 60
-    ✅ VERDICT: CLEAN
-
-==================================================
-[HASH] Checking: 44d88612fea8a8f36de82e1278abb02f
-    File Name        : TieringEngineService.exe
-    File Type        : Powershell
-    Malicious        : 66
-    Suspicious       : 0
-    Harmless         : 0
-    ⚠️  VERDICT: MALICIOUS
-
-==================================================
-[HASH] Checking: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
-    File Name        : android-cts-7.1_r6-linux_x86-arm.zip
-    File Type        : unknown
-    Malicious        : 0
-    Suspicious       : 0
-    Harmless         : 0
-    ✅ VERDICT: CLEAN
-
-==================================================
-     SCAN COMPLETE
-==================================================
-
+### 🔹 Output 3
+![Output3](Output%20Images/ioc%20checker%20terminal%20output3.jpeg)
+  
 ## Disclaimer
 This tool is built for educational and SOC training purposes only.
 API key required — get a free key at virustotal.com
